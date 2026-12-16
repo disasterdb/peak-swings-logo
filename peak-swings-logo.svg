@@ -1,0 +1,38 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background optional - comment out for transparent -->
+  <!-- <rect width="512" height="512" fill="#0a0a0a"/> -->
+  
+  <!-- Gold ring under the pin -->
+  <path d="M 256 410 
+           C 160 410, 120 450, 120 480 
+           C 120 510, 160 520, 256 520 
+           C 352 520, 392 510, 392 480 
+           C 392 450, 352 410, 256 410 
+           Z" 
+        fill="#FDB927" transform="translate(0, -20)"/>
+  
+  <!-- Map pin body in gold -->
+  <path d="M 256 40 
+           C 380 40, 460 140, 460 240 
+           C 460 340, 256 480, 256 480 
+           C 256 480, 52 340, 52 240 
+           C 52 140, 132 40, 256 40 Z" 
+        fill="#FDB927"/>
+  
+  <!-- Purple plug icon -->
+  <g transform="translate(256, 220) scale(1.4)">
+    <!-- Plug body -->
+    <path d="M -50 -30 
+             Q -50 -60, 0 -60 
+             Q 50 -60, 50 -30 
+             L 50 20 
+             Q 50 50, 0 50 
+             Q -50 50, -50 20 Z" 
+          fill="#552583"/>
+    <!-- Prongs -->
+    <rect x="-28" y="-95" width="16" height="40" rx="4" fill="#552583"/>
+    <rect x="12" y="-95" width="16" height="40" rx="4" fill="#552583"/>
+    <!-- Bottom stem -->
+    <rect x="-12" y="40" width="24" height="30" rx="4" fill="#552583"/>
+  </g>
+</svg>
